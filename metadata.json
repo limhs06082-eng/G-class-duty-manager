@@ -1,0 +1,6 @@
+{
+  "name": "G-역할 당번 관리 앱",
+  "description": "초등학교 담임교사를 위한 학급 역할, 당번, 청소구역 자동 순환 배정 및 스마트 전자칠판 관리 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
